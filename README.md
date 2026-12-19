@@ -12,6 +12,8 @@ Turn participant-provided profile signals into transparent compatibility convers
 
 [**↗ Launch Pairadox**](https://eshablink.github.io/PAIRADOX/) · [**Source code**](https://github.com/Eshablink/PAIRADOX) · [**Report an issue**](https://github.com/Eshablink/PAIRADOX/issues)
 
+Use the six synthetic participants already loaded. Open **Profile Analysis** to inspect the evidence, then **Match Rankings** to compare the five matches. The browser demo uses rules and templates. No account or personal data is required.
+
 <br/>
 
 ![Status](https://img.shields.io/badge/status-live%20demo-9b87f5?style=for-the-badge)
